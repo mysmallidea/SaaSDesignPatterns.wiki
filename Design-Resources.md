@@ -26,3 +26,7 @@
 ## Code Snippets
 
 * http://bootsnipp.com/
+
+## Images
+
+* https://placeit.net/
