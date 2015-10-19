@@ -7,6 +7,8 @@ Landing page services:
 * Instapage
 * LaunchRock
 * Unbounce
+* https://www.prefinery.com
+* https://kickofflabs.com
 
 Advantages: 
 * A/B split testing 
@@ -45,4 +47,8 @@ Sinatra apps are a breeze to deploy to Heroku:
     # Bam, you're done
     $ heroku open
     # opens in browser
+
+DIY resources: 
+* https://github.com/hashrocket/coming-soon
+* https://github.com/renderedtext/coming-soon
 
