@@ -1,5 +1,5 @@
-Heroku
-DigitalOcean
-Rackspace
-Amazon EC2
-EngineYard
+* Heroku
+* DigitalOcean
+* Rackspace
+* Amazon EC2
+* EngineYard
