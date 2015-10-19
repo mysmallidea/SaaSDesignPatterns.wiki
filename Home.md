@@ -2,7 +2,7 @@ Welcome to the SaaSDesignPatterns wiki!
 
 This is a repository of sass design patterns - not best practices necessarily, but a collection of techniques, tools, and design patterns to inspire you to get things done, show how other apps have done things, and remind you how you've done it successfully in the past. 
 
-Examples:
+## Examples:
 
 - Dashboard layout
 - Admin backends & admin namespace
@@ -18,6 +18,10 @@ Each section would have several different examples and a commentary on each.
 
 Articles are not meant to be code-complete, or even a walkthrough, but merely to give a visual overview of each pattern. 
 
-Resources:
+## Resources:
 
 - "Patterns are a widely used concept in computer science to describe good solutions to reoccurring problems in an abstract form.” http://www.cloudcomputingpatterns.org/
+
+## Contributing:
+
+Feel free to edit the wiki and add your design patterns. You may make corrections, but please refrain from deleting anything unless it's obviously wrong. You can use [issues](https://github.com/mysmallidea/SaaSDesignPatterns/issues) to call out anything that you think needs discussion. 
