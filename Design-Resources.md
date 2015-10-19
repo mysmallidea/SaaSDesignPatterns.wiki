@@ -1,4 +1,4 @@
-## Design Kits: 
+## Design Kits
 
 * http://www.creative-tim.com/product/get-shit-done-pro
 * http://www.creative-tim.com/product/light-bootstrap-dashboard-pro
@@ -14,7 +14,7 @@
 * http://www.creative-tim.com/
 * http://bootstraptaste.com/
 
-## Alternative CSS Frameworks: 
+## Alternative CSS Frameworks
 * http://purecss.io/
 * http://getskeleton.com/
 * http://getbase.org/
@@ -22,3 +22,7 @@
 * https://html5boilerplate.com/
 * http://concisecss.com/
 * http://www.picnicss.com/
+
+## Code Snippets
+
+* http://bootsnipp.com/
