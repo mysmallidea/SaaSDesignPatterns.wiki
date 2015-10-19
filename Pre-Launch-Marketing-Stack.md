@@ -36,6 +36,7 @@ Disadvantages:
 One nice thing about Sinatra is that you can build some basic logic into your landing page and possibly even build a very basic MVP with some logic, without the weight and dependencies of a full-scale Rails app. 
 
 Sinatra apps are a breeze to deploy to Heroku: 
+
     $ git init
     $ heroku create MyFreakingAwesomeApp
     $ git add .
