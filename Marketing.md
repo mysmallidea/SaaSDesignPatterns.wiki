@@ -1,0 +1,1 @@
+Entrepreneur.com: [How to Create a Social-Media Marketing Plan From Scratch (Infographic)](http://www.entrepreneur.com/article/249306)
