@@ -1,3 +1,9 @@
+## Essentials
+
+* http://tractionstack.com
+
+## Easy, affordable Marketing Tools
+
 * Drip
 * SumoMe
 
@@ -51,4 +57,3 @@ Sinatra apps are a breeze to deploy to Heroku:
 DIY resources: 
 * https://github.com/hashrocket/coming-soon
 * https://github.com/renderedtext/coming-soon
-
