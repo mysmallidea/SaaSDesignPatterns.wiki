@@ -14,6 +14,10 @@
 * http://www.creative-tim.com/
 * http://bootstraptaste.com/
 
+## Design Inspiration
+
+* http://www.landingfolio.com
+
 ## Alternative CSS Frameworks
 * http://purecss.io/
 * http://getskeleton.com/
