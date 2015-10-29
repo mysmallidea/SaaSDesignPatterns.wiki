@@ -27,6 +27,12 @@
 
 * http://bootsnipp.com/
 
-## Images
+## Placeholder Images
 
 * https://placeit.net/
+* http://placekitten.com
+* http://lorempixel.com
+
+## Stock Photos
+
+* http://mystock.photos
