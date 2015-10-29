@@ -1,0 +1,1 @@
+[Anatomy of good service object](http://yukas.by/ruby/design/2015/10/22/anatomy-of-good-service-object/)
