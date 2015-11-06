@@ -44,4 +44,7 @@
 
 ## Stock Photos
 
+You know where to get all the conventional stock photos. Here are some you may not have heard of: 
+
 * http://mystock.photos
+* http://deathtothestockphoto.com
