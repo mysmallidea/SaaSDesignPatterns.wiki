@@ -64,3 +64,8 @@ You know where to get all the conventional stock photos. Here are some you may n
 * http://jaymantri.com/
 * https://stock.tookapic.com/?filter=free
 * http://www.stockvault.net/
+
+
+
+Favicon
+http://realfavicongenerator.net
